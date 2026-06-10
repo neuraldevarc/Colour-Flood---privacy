@@ -5,135 +5,126 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - Colour Flood</title>
     <style>
+        :root {
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #1e293b;
+            --text-muted: #64748b;
+            --primary-color: #2563eb;
+            --border-color: #e2e8f0;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #0f172a;
+                --card-bg: #1e293b;
+                --text-color: #f1f5f9;
+                --text-muted: #94a3b8;
+                --primary-color: #3b82f6;
+                --border-color: #334155;
+            }
+        }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
-            background-color: #f4f6f8;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 40px 20px;
         }
         .container {
-            background: #ffffff;
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--card-bg);
             padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05), 0 1px 3px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.025);
+            border: 1px solid var(--border-color);
         }
         h1 {
-            color: #111827;
-            font-size: 2.2em;
-            border-bottom: 2px solid #e5e7eb;
-            padding-bottom: 12px;
+            font-size: 2.25rem;
             margin-top: 0;
+            margin-bottom: 8px;
+            color: var(--text-color);
+            font-weight: 800;
+        }
+        .last-updated {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 16px;
         }
         h2 {
-            color: #1f2937;
-            font-size: 1.5em;
-            margin-top: 30px;
-            border-bottom: 1px solid #e5e7eb;
-            padding-bottom: 6px;
-        }
-        h3 {
-            color: #374151;
-            font-size: 1.1em;
-            margin-top: 20px;
+            font-size: 1.5rem;
+            margin-top: 32px;
+            margin-bottom: 16px;
+            color: var(--text-color);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
         }
         p {
+            margin-top: 0;
             margin-bottom: 16px;
+            color: var(--text-color);
         }
-        ul, ol {
-            padding-left: 20px;
-            margin-bottom: 16px;
+        ul {
+            margin-top: 0;
+            margin-bottom: 24px;
+            padding-left: 24px;
         }
         li {
             margin-bottom: 8px;
         }
-        code {
-            background-color: #f3f4f6;
-            padding: 2px 6px;
-            border-radius: 4px;
-            font-family: monospace;
-            font-size: 0.9em;
-        }
         a {
-            color: #2563eb;
+            color: var(--primary-color);
             text-decoration: none;
+            font-weight: 500;
         }
         a:hover {
             text-decoration: underline;
         }
         .footer {
-            margin-top: 40px;
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border-color);
             text-align: center;
-            font-size: 0.85em;
-            color: #6b7280;
+            font-size: 0.875rem;
+            color: var(--text-muted);
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Privacy Policy for Colour Flood</h1>
-        <p><strong>Effective Date: June 3, 2026</strong></p>
-        <p>This Privacy Policy describes how we collect, use, and process your personal information when you download, install, and play <strong>Colour Flood</strong> (the "App"), a game developed and offered by Tarpara Krish ("we", "us", or "our").</p>
-        <p>By installing and using the App, you agree to the collection and use of information in accordance with this policy.</p>
-
-        <h2>1. Information Collection and Use</h2>
-        <p>We do not directly collect, request, store, or transmit any personally identifiable information (such as your name, email address, physical address, phone number, or contacts).</p>
-        <p>However, the App utilizes third-party services that may collect information used to identify you, serve advertisements, and analyze app performance.</p>
-
-        <h3>A. Third-Party Advertising and Consent Services</h3>
-        <p>The App integrates third-party Software Development Kits (SDKs) from <strong>Google LLC</strong>:</p>
-        <ul>
-            <li><strong>Google AdMob:</strong> Used to display banner, interstitial, and rewarded ads to support the development of this free game.</li>
-            <li><strong>Google User Messaging Platform (UMP) SDK:</strong> Used to manage user privacy consent preferences in compliance with regional regulations (such as GDPR in Europe).</li>
-        </ul>
-        <p>These third-party networks may collect and process:</p>
-        <ul>
-            <li><strong>Device Identifiers:</strong> Your Google Advertising ID (AAID), IP address, device model, and OS version.</li>
-            <li><strong>Location Data:</strong> Approximate location derived from your IP address to deliver localized ads.</li>
-            <li><strong>Ad Interaction Data:</strong> Information about how you interact with ads (impressions, clicks, and video views).</li>
-        </ul>
-        <p>You can learn more about how Google uses data by reviewing the <a href="https://policies.google.com/privacy" target="_blank">Google Privacy & Terms Policy</a>.</p>
-
-        <h2>2. Device Permissions Required</h2>
-        <p>To function properly, the App requests the following permissions from your operating system:</p>
-        <ul>
-            <li><strong>Internet Access (<code>INTERNET</code>):</strong> Allows the App to download game assets, fetch ads, and manage consent configurations.</li>
-            <li><strong>Access Network State (<code>ACCESS_NETWORK_STATE</code>):</strong> Allows the App to verify whether a stable internet connection is available before communicating with ad servers.</li>
-        </ul>
-
-        <h2>3. Data Storage (SharedPreferences)</h2>
-        <p>The App stores some gameplay preferences locally on your device using <code>SharedPreferences</code>. This data remains on your device and is never uploaded to our servers:</p>
-        <ul>
-            <li>Language preference</li>
-            <li>Game difficulty settings</li>
-            <li>Game mode (Single-player, vs. Bot, or local 2-Player)</li>
-            <li>Visual interface theme (Dark Mode / Light Mode preference)</li>
-            <li>User consent preferences for ads (UMP consent status)</li>
-        </ul>
-
-        <h2>4. Children’s Privacy</h2>
-        <p>This App is designed to be family-friendly. However, we do not knowingly collect personal information from children. If you are a parent or guardian and you are aware that your child has provided a third-party service in our App with personal data without your consent, please contact us or configure your child's device settings to restrict personalized tracking.</p>
-
-        <h2>5. Controlling Your Privacy Settings</h2>
-        <p>You have complete control over how your data is used for advertising:</p>
-        <ol>
-            <li><strong>In-App Settings:</strong> You can review or change your ad personalization consent settings at any time by going to <strong>Settings</strong> in the App and clicking the <strong>Privacy Settings</strong> button.</li>
-            <li><strong>Android Device Settings:</strong> You can opt-out of interest-based ads or reset your Google Advertising ID by navigating to: <code>Settings -> Google -> Ads -> Reset advertising ID / Opt out of Ads Personalization</code> on your Android device.</li>
-        </ol>
-
-        <h2>6. Changes to This Privacy Policy</h2>
-        <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Effective Date" at the top.</p>
-
-        <h2>7. Contact Us</h2>
-        <p>If you have any questions, feedback, or concerns regarding this Privacy Policy, please contact us at:</p>
-        <ul>
-            <li><strong>Email:</strong> <a href="mailto:neuraldevarc@gmail.com">neuraldevarc@gmail.com</a></li>
-        </ul>
-    </div>
+<div class="container">
+    <h1>Privacy Policy</h1>
+    <div class="last-updated">Last updated: June 10, 2026</div>
+    <p>This privacy policy governs your use of the mobile application <strong>Colour Flood</strong> (the "Application") created by <strong>neuraldevarc</strong> (referred to as "we", "us", or "our").</p>
+    <p>The Application is a free game supported by advertisements. This service is provided at no cost and is intended for use as-is.</p>
+    <h2>1. Information Collection and Use</h2>
+    <p>We do not collect or request any personal identification information (PII) directly through the Application. However, the Application uses third-party services that may collect information used to identify you. The collection of this data is managed by the respective third-party providers under their privacy policies.</p>
+    
+    <p>Link to the privacy policy of third-party service providers used by the Application:</p>
+    <ul>
+        <li><a href="https://www.google.com/policies/privacy/" target="_blank" rel="noopener noreferrer">Google Play Services</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank" rel="noopener noreferrer">AdMob (Google Ads)</a></li>
+    </ul>
+    <h2>2. AdMob and Advertising Identifiers</h2>
+    <p>To deliver relevant in-game advertising, the Application utilizes Google AdMob. AdMob may access your device's unique advertising identifier (e.g., Android Advertising ID - AAID) and device information to customize, serve, and measure the effectiveness of advertisements. If you are located in the European Economic Area (EEA), consent for personalized advertisements is requested via Google's User Messaging Platform (UMP) consent SDK, in accordance with applicable laws.</p>
+    <h2>3. Log Data</h2>
+    <p>We want to inform you that whenever you use our Service, in a case of an error in the app, we (via third-party products) collect data and information on your phone called Log Data. This Log Data may include information such as your device Internet Protocol ("IP") address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.</p>
+    <h2>4. Cookies</h2>
+    <p>Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.</p>
+    <p>This Service does not use these "cookies" explicitly. However, the app may use third-party code and libraries that use "cookies" to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device.</p>
+    <h2>5. Children's Privacy</h2>
+    <p>These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13 years of age. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to take the necessary actions.</p>
+    <h2>6. Security</h2>
+    <p>We value your trust in providing us your Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.</p>
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
     <div class="footer">
-        <p>&copy; 2026 Tarpara Krish. All rights reserved.</p>
+        <p>If you have any questions or suggestions about this Privacy Policy, do not hesitate to contact us at:</p>
+        <p><strong>neuraldevarc@gmail.com</strong></p>
+        <p>&copy; 2026 Colour Flood. All rights reserved.</p>
     </div>
+</div>
 </body>
 </html>
